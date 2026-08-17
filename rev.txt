@@ -1,0 +1,17 @@
+git add file
+git add.
+git commit -m "  "
+git status
+git ls-files
+echo hoe >>(or)> filename with extension
+git log --oneline
+git show HEAD
+git show HEAD~1/2/3/
+git show HEAD~1:file name with extension
+git show file object id 
+git restore --staged filanemane with extension(or).
+git restore file name with extension  (discard local changes)(only for tracked)
+git restore . (discard local changes)(only for tracked)
+git clean  (remove all untracked files)
+git rm filename with extension  
+git restore --source=HEAD~1 (restore tracked file to an earlier version)(priority order to point of recovery specified point >working directory>staged copy>commited)
